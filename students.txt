@@ -1,0 +1,4 @@
+name,id,department
+nandhis,97,cse
+Parvathi,10,cse
+Ajith,90,it
